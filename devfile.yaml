@@ -46,6 +46,7 @@ commands:
       commandLine: "npm install; nodemon app.js"
       group:
         kind: run
+        isDefault: true
   - id: 4-debug
     exec:
       label: "Run the web app (debugging enabled)"
